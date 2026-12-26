@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="pane" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e0e7ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#bg)"/>
+  <!-- Left chat area -->
+  <rect x="24" y="28" width="34" height="72" rx="8" fill="rgba(255,255,255,0.22)"/>
+  <rect x="30" y="38" width="22" height="6" rx="3" fill="rgba(255,255,255,0.85)"/>
+  <rect x="30" y="50" width="16" height="5" rx="2.5" fill="rgba(255,255,255,0.65)"/>
+  <rect x="30" y="82" width="22" height="10" rx="4" fill="rgba(255,255,255,0.4)"/>
+  <!-- Right pinned study panel -->
+  <rect x="64" y="28" width="40" height="72" rx="8" fill="url(#pane)"/>
+  <rect x="70" y="38" width="20" height="6" rx="3" fill="#2563eb"/>
+  <rect x="70" y="50" width="28" height="4.5" rx="2.2" fill="#64748b"/>
+  <rect x="70" y="60" width="24" height="4.5" rx="2.2" fill="#64748b"/>
+  <rect x="70" y="70" width="26" height="4.5" rx="2.2" fill="#94a3b8"/>
+  <!-- Pin indicator dot -->
+  <circle cx="96" cy="40" r="5" fill="#f59e0b"/>
+</svg>
