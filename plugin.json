@@ -1,0 +1,12 @@
+{
+  "name": "deep-study-panel",
+  "displayName": "深度学习延申面板",
+  "version": "1.0.0",
+  "description": "在 Antigravity 右侧辅助面板（aux_pane）按需开启深度学习模式：自动固定新对话首条核心回答（绝不覆盖），完整渲染 Markdown/代码高亮/LaTeX 数学公式，支持多标签固定任意回复与划词双模式引用追问。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "开启深度学习面板，帮我系统讲解 Transformer 的自注意力机制与公式推导",
+    "打开深度学习面板，把本对话的核心回答固定到右侧",
+    "把刚才这条回复也 Pin 到右侧学习面板作为新标签页"
+  ]
+}

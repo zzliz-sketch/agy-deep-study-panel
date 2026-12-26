@@ -1,0 +1,18 @@
+{
+  "deep-study-panel-tracker": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "agy-node.cmd ./bin/hook.mjs",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "agy-node.cmd ./bin/hook.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}
